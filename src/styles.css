@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600;1,700&display=swap');
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    color: #2d3748;
+    background-color: #ffffff;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.puspres-header-gradient {
+  background: linear-gradient(95deg, #cf6c14 0%, #d88f13 52%, #c3aa0e 100%);
+}
+
+.puspres-pill-badge {
+  background: linear-gradient(90deg, #df851e 0%, #f5c315 100%);
+  box-shadow: 0 5px 14px rgba(217, 130, 31, 0.28);
+}
+
+.puspres-cta-orange {
+  background: linear-gradient(90deg, #de831d 0%, #e99a1e 100%);
+  box-shadow: 0 3px 10px rgba(222, 131, 29, 0.25);
+}
+
+.puspres-cta-olive {
+  background: linear-gradient(90deg, #98a21e 0%, #c1b317 100%);
+  box-shadow: 0 4px 12px rgba(164, 166, 26, 0.28);
+}
+
+.puspres-cyan-card {
+  background: linear-gradient(135deg, #1ea8e2 0%, #1095cf 100%);
+  box-shadow: 0 6px 18px rgba(16, 149, 207, 0.2);
+}
+
+.puspres-quote-banner {
+  background: linear-gradient(95deg, #df7f1e 0%, #f5be14 100%);
+  box-shadow: 0 10px 26px rgba(223, 127, 30, 0.22);
+}
+
+.puspres-footer-gradient {
+  background: linear-gradient(115deg, #9f8311 0%, #ca7315 55%, #be5714 100%);
+}
+
+.puspres-mono-white-from-light {
+  filter: invert(1) brightness(2.25);
+  mix-blend-mode: screen;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

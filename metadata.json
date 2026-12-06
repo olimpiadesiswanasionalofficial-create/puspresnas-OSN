@@ -1,0 +1,6 @@
+{
+  "name": "Pusat Prestasi Nasional",
+  "description": "Beranda resmi Pusat Prestasi Nasional, Sekretariat Jenderal Kementerian Pendidikan Dasar dan Menengah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

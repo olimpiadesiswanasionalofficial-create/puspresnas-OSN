@@ -1,0 +1,47 @@
+<div class="min-h-screen flex flex-col bg-white">
+  <app-navbar
+    (selectNavInfo)="onSelectNavInfo($event)"
+    (searchSubmitted)="onSearchSubmitted($event)"
+    (scrollToSection)="scrollToSection($event)"
+  />
+
+  <main class="flex-1">
+    <app-hero-section />
+
+    <app-esertifikat-section
+      (requestDownload)="onRequestCertificateDownload($event)"
+      (openSyncModal)="onOpenCbtSync()"
+    />
+
+    <app-talent-sections
+      (openFeaturedVideo)="onOpenFeaturedVideo()"
+      (selectJenjang)="onSelectJenjang($event)"
+      (selectProgram)="onSelectProgram($event)"
+    />
+
+    <app-news-announcements
+      (selectKategori)="onSelectKategori($event)"
+      (selectBerita)="onSelectBerita($event)"
+      (openAllBerita)="onOpenAllBerita()"
+      (selectPengumuman)="onSelectPengumuman($event)"
+      (openAllPengumuman)="onOpenAllPengumuman()"
+    />
+
+    <app-media-footer
+      (selectPoster)="onSelectPoster($event)"
+      (openAllPosters)="onOpenAllPosters()"
+      (openUlt)="onOpenUlt()"
+    />
+  </main>
+
+  <app-detail-modal
+    [modal]="activeModal()"
+    (closeModal)="activeModal.set(null)"
+    (selectSearchResult)="onSelectSearchResult($event)"
+  />
+
+  <app-esertifikat-modal
+    [mode]="esertifikatModal()"
+    (closeModal)="esertifikatModal.set(null)"
+  />
+</div>
